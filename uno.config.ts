@@ -1,5 +1,4 @@
 import { presetUni } from '@uni-helper/unocss-preset-uni'
-
 import {
   defineConfig,
   presetIcons,
@@ -8,6 +7,16 @@ import {
 } from 'unocss'
 
 export default defineConfig({
+  // 新增 rules 数组，放入自定义工具类规则
+  rules: [
+    // 自定义 global-page 类，对应目标 height 计算样式
+    ['global-bar', {
+      height: 'calc(100vh - var(--window-top) - 50px - var(--window-bottom))',
+    }],
+    ['global-page', {
+      height: 'calc(100vh - var(--window-top) - var(--window-bottom))',
+    }],
+  ],
   presets: [
     presetUni({
       attributify: {

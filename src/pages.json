@@ -175,6 +175,22 @@
       "root": "subPages",
       "pages": [
         {
+          "path": "collect-red-envelope/index",
+          "type": "page",
+          "name": "collect-red-envelope",
+          "style": {
+            "navigationBarTitleText": "领取红包"
+          }
+        },
+        {
+          "path": "fortune/index",
+          "type": "page",
+          "name": "collect-red-envelope",
+          "style": {
+            "navigationBarTitleText": "领取红包"
+          }
+        },
+        {
           "path": "styles/index",
           "type": "page",
           "name": "styles",

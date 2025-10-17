@@ -21,6 +21,8 @@ type _LocationUrl =
   "/pages/router/demo-string" |
   "/pages/router/index" |
   "/pages/uni-ku-root/index" |
+  "/subPages/collect-red-envelope/index" |
+  "/subPages/fortune/index" |
   "/subPages/styles/index" |
   "/subEcharts/echarts/index" |
   "/subAsyncEcharts/asyncEcharts/index";
